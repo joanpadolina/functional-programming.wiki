@@ -19,7 +19,7 @@ Ik wil voor mijn concept een speelgoed uitbeelden met verschillende speelgoed be
 
 [schetsen]
 
-Tweede concept uitleg.
+## Tweede concept uitleg.
 
 Een tijdlijn van de kinderspeelgoed die op horizontale manier wordt verbeeld. Dit is vooral interessant voor op de muur waar mensen langs kunnen lopen.  Je loopt of terug in de tijd of naar de toekomst. Je ziet de verschillen per jaar en de hoeveelheid speelgoed die aanwezig is. 
 
