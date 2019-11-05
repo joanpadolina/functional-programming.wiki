@@ -6,21 +6,12 @@ Als voorbeeld is er aangegeven dat het meest voorkomende  categorie in een visua
 
 ## Concept
 
-Voor mijn concept wil ik onderzoek doen naar het meest voorkomende voorwerpen die er zijn en dit uitprinten op de muur
+Voor mijn concept wil ik onderzoek doen naar het meest voorkomende voorwerpen die er zijn en dit grafisch uitbeelden op de muren van het tropenmuseum. Wat mij het meest aantrok is de **Sunburst Sequence** waarbij je de landen als hoofdonderwerp neemt en in kleinere vlakken kan opdelen zodat je kan zien van welk herkomst het meest verzameld is. 
+Wat mij het meest aantrok is de Sunburst Sequence waarbij je de landen als hoofdonderwerp neemt en in kleinere vlakken kan opdelen zodat je kan zien van welk herkomst het meest verzameld is.
 
-Wat mij het meest aantrok is de Sunburst Sequence waarbij je de landen als hoofdonderwerp neemt en in kleinere vlakken kan opdelen zodat je kan zien welke herkomst het meest voorkomt 
+![sketch-sequence](https://github.com/joanpadolina/functional-programming/blob/master/wiki%20assets/sketch_sequence.png)
 
+Wat mij vooral aantrek bij mijn schets is dat door de 'Sequence Sunburst' het net lijkt alsof het een zon is waardoor de data die ik onder heb ge-schets op gebouwen lijkt. Dit heeft mij meer een gevoel dat het een verhaal is meer dan een datavisualisatie.
 ![sunburst](https://github.com/joanpadolina/functional-programming/blob/master/wiki%20assets/sunburst.gif)
 
-## Eerste concept uitleg.
 
-Ik wil voor mijn concept een speelgoed uitbeelden met verschillende speelgoed beschikbaar. Een groot speelgoed van veraf en als je dichterbij bekijkt zie je dan de afbeeldingen van een speelgoed. Een interactief beeld van het onderwerp Kinderspeelgoed. 
-
-[schetsen]
-
-## Tweede concept uitleg.
-
-Een tijdlijn van de kinderspeelgoed die op horizontale manier wordt verbeeld. Dit is vooral interessant voor op de muur waar mensen langs kunnen lopen.  Je loopt of terug in de tijd of naar de toekomst. Je ziet de verschillen per jaar en de hoeveelheid speelgoed die aanwezig is. 
-
-
-[schetsen ]
