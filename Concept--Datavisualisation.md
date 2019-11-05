@@ -6,12 +6,11 @@ Als voorbeeld is er aangegeven dat het meest voorkomende  categorie in een visua
 
 ## Concept
 
-Voor mijn  concept wil ik graag een onderwerp kiezen met emotionele waarde. Een onderwerp dat iedereen wel herkent maar ook waarde aan hecht. 
-In een van de categorie ben ik ontspanning tegengekomen met een subcategorie: kinderspeelgoed.
+Voor mijn concept wil ik onderzoek doen naar het meest voorkomende voorwerpen die er zijn en dit uitprinten op de muur
 
-Kinderspeelgoed is een herkenbaar voorwerp die weinig tot geen uitleg nodig heeft. In een oogopslag herken je ook speelgoed. 
+Wat mij het meest aantrok is de Sunburst Sequence waarbij je de landen als hoofdonderwerp neemt en in kleinere vlakken kan opdelen zodat je kan zien welke herkomst het meest voorkomt 
 
-Dit lijkt mij een goede maar ook sentimentele voorwerp voor de gasten die snel willen zien wat er allemaal in de opslag bevindt. 
+![sunburst](https://github.com/joanpadolina/functional-programming/blob/master/wiki%20assets/sunburst.gif)
 
 ## Eerste concept uitleg.
 
