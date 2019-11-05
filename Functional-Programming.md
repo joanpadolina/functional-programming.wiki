@@ -2,7 +2,7 @@
 
 Op de pagina geeft ik de hoogtepunten van de college die voor mij handig zijn om een pagina erover te schrijven. Het draait voornamelijk om uitleg in code en introductie van programma's waarmee wij gaan werken.
 
-## Dag 1 | Maandag Laurens functional programming
+## Dag 1 | Laurens functional programming github
 
 **De vraag:** Hoe maak ik van een lijst githubpages een array en string?
 
@@ -45,6 +45,33 @@ for (const element in array1) {
 // expected output: "2"
 ```
 
-Laurens heeft laten zien hoe je een lijst links in een array plaats en dit als een string mee geven. Deze string kan veranderen door het de split te gebruiken en de indexOf
+Laurens heeft laten zien hoe je een lijst links in een array plaats en dit als een string meegeven. Deze string kan veranderen door het de split te gebruiken en de indexOf
 
 Uiteindelijk is en functional programming een functie die je hergebruik en steeds voor een andere onderwerpen kan gebruiken. 
+
+Uiteindelijk oplossing voor het veranderen van de _frontend-application_ naar _functional-programming_
+```javascript
+function changeStrings(stringArray, oldString, newString){
+    var newArray = []
+    var currentString = ""
+    for (currentString of stringArray){
+        var stringIndex = checkifStringExists(oldString, currentString)
+
+        if (stringIndex != -1){
+            newArray.push(currentString.slice(0, stringIndex -1) + newString)
+        }
+        else { 
+            console.log("haven't found ", oldString, "replacing with etc.", currentString) 
+        }
+    }
+    return newArray
+}
+function checkStringPosition(subString, superString){
+    return superString.indexOf(subString)
+}
+changeStrings(["","frontend","htttp://frontend"],"frontend","functional")
+```
+
+## Dag 2 | Dinsdag Danny 
+
+Een korte toelichting over het vak en de library D3.js. Ook wordt er verteld hoe je bepaalde grafische elementen met elkaar kan combineren en hoe data opgeschoond kan worden. 
