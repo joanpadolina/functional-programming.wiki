@@ -5,5 +5,12 @@
 
 ## Javascript 
 1. [String veranderen](https://github.com/joanpadolina/functional-programming/wiki/Functional-Programming)
+1. [newCodes](https://github.com/joanpadolina/functional-programming/wiki/Explained-newCodes)
+1. [Data opschoning](https://github.com/joanpadolina/functional-programming/wiki/Data-Opschoning)
+1. [SparQL](https://github.com/joanpadolina/functional-programming/wiki/SparQl)
 
 ## D3.js
+
+## Logboek
+
+1. [Week 1](https://github.com/joanpadolina/functional-programming/wiki/Programming-course-logboek)
