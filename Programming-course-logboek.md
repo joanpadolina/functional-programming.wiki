@@ -75,3 +75,8 @@ changeStrings(["","frontend","htttp://frontend"],"frontend","functional")
 ## Dag 2 | Dinsdag Danny 
 
 Een korte toelichting over het vak en de library D3.js. Ook wordt er verteld hoe je bepaalde grafische elementen met elkaar kan combineren en hoe data opgeschoond kan worden. 
+
+## Dag 3 | Woensdag 
+Vandaag was het een doe-het-zelf dag waarbij ik SparQL queries ben gaan schrijven voor mijn concept. Ivo heeft ij geholpen om een begin te maken van mijn concept. Waar ik al gauw achterkwam (Ivo ook) dat mijn concept te breed is voor de SparQl queries. Dit komt omdat ik landen en objecten aanroepen en je weinig resultaat gaat krijgen omdat de thesaurus daar verschillende subcategorien maken. 
+
+Nu leek het toch handig om een onderwerp te kiezen waar ik het zelfde Sunburst sequence kan krijgen. Kleding is daarom ook aanbod gekomen. Als ik alle kleding ophaal van de collectie en dat onder verdeel in subcategorie zoals betekenis, bruikbaarheid, en doel van een bepaald kleding.
