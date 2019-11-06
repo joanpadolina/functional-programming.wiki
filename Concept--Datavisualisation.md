@@ -15,3 +15,59 @@ Wat mij vooral aantrek bij mijn schets is dat door de 'Sequence Sunburst' het ne
 ![sunburst](https://github.com/joanpadolina/functional-programming/blob/master/wiki%20assets/sunburst.gif)
 
 
+## Catergoriën verdeeld
+
+1. Afrika
+1. Azie
+1. Oceanie
+1. Amerika
+1. Eurazie
+
+Deze grote groepen worden dan kleiner verdeeld in de Soort objecten dat er zijn (16 objecten). Elke object heeft dan ook een sub-object en daar kies in één van die het meest van .
+
+(212586) **Beeldmaterialen** > beeldmateriaal naar medium of techniek > Beeldhouwwerken
+
+(9593) **Geluidsmiddelen** > Geluiden naar akoestisch > aerofonen
+
+(39905) **Gereedschap en uitrusting** > Uitrusting > Uitrusting naar context
+
+(42073) **Houders** > Houders naar functie of context > Culunaire houders
+
+(19482) **Informatievormen** > informatiedragers > informatie dragers naar functie > Correspondentie
+
+(80086) **Kleding** > Kleding accessoires > Op het lichaam dragen > accessoires omg het middel of daaronder
+
+(1673) **Meetinstrument** > meetinstrumenten voor het meten van omvang > Uurwerken 
+
+(33376) **Objectgenres** > objectgenres naar functie > ceremonieel objecten > Religieuze objecten
+
+(5165) **Objectgroepen en systemen** > objectgroep > objectgroepen specifieke context > groepen en voertuigen
+
+(2212) **Onderdelen** > onderdelen naar algemene context > bevestigingsmiddelen
+
+(8693) **Ontspanningsmiddelen** > ontspanningsmiddelen voor niet-competitieve activiteiten > poppenspelpoppen 
+
+(6325) **Ruilmiddelen** > geld > munten > munten naar functie
+
+(21854) **Vervoermiddelen** > transportmiddelen >vaartuigen > vaartuigen naar specifieke type 
+
+(36376) **Wapens en munitie** > wapens > projectielenwapen > projectiewapens met niet-explosief voortstuwingsmiddel 
+
+(18513) **Interieurinrichting** > interieurinrichting naar vorm of functie > Meubilair > meubilair naar vorm of functie 
+
+(67160) **Bebouwde omgeving** > bouwwerken > bouwwerken naar specifiek type > bouwwerken naar functie 
+
+**Van de objecten categorie heb ik de aantallen geschreven zodat ik kan zien welke het meest van is verzameld.**
+Van hoog naar laag
+
+* Beeldmaterialen
+* Kleding
+* Bebouwde omgeving
+* Houders
+* Gereedschappen en uitrusting
+* Wapens
+* Objectgenres
+* Vervoermiddelen
+* Informatievormen
+* Interieurinrichting
+
