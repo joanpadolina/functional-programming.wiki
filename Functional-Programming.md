@@ -148,3 +148,15 @@ let newarray = convertArrayValuesToUppercase(stringInStudent);
 console.log(convertArrayValuesToUppercase(newarray))
 
 ```
+
+
+## Code snippets
+
+.map 
+Loop door het hele array en maakt direct een nieuwe array aan
+
+.forEach
+pakt elke item en de functie controleert elke item 
+
+.replace
+best te gebruiken met forEach zodat je elke in item loopt en zonodig vervangt
