@@ -5,7 +5,7 @@
 
 ## Javascript 
 1. [String veranderen](https://github.com/joanpadolina/functional-programming/wiki/Functional-Programming)
-1. [newCodes](https://github.com/joanpadolina/functional-programming/wiki/Explained-newCodes)
+1. [Free Code Camp](https://github.com/joanpadolina/functional-programming/wiki/Free-Code-Camp)
 1. [Data opschoning](https://github.com/joanpadolina/functional-programming/wiki/Data-Opschoning)
 1. [SparQL](https://github.com/joanpadolina/functional-programming/wiki/SparQl)
 
