@@ -2,6 +2,11 @@
 
 Waarom bestaat er functional programming en wat is het doel hiervan.
 
+Wanneer je functie aanmaak wil je dit hergebruiken waardoor je niet steeds verschillende functie er voor uitschrijft. Nu kan je met functional programming de code die je schrijft opdelen en elke stuk hergebruiken. 
+Naast de functionaliteit is het ook beter te lezen en wordt het ook een stuk korter geschreven. Elk event of functie kan dus worden opgedeeld in kleinere functies. Het is dan ook niet meer nodig om hardcodes neer te zetten omdat je parameter gebruikt bij elke functie en functies buiten de scope kan aanroepen. Dit wordt de High order function genoemd.
+Je geeft dus per functie de pure functie en dat betekent dat die functie maar één taak heeft. 
+
+Als je geen ervaring heb met het aanroepen van functies in een functie kan dit nogal raar lezen. Maar als je stap gewijs opzoek gaan naar wat elke functie verricht, kom de logica misschien niet snel door maar je gaat er wel achterkomen dat het functioneler werkt dan alles in 1 code te schrijven. 
 
 Programming paradigm 
 Functional logic en purply function
@@ -9,9 +14,9 @@ Functional logic en purply function
 Een programmeer taal die op een bepaalde manier is geschreven en dat bepaalt hoe jij het schijft.
 Object georiënteerd en functioneel georiënteerd.
 
-Wikipedia!
+## Wikipedia!
 
-INPUT > PROCESS > OUTPUT
+## INPUT > PROCESS > OUTPUT
 ``` Javascript
 function calculate (parameter) {
     return tip = 0.15 * parameter
