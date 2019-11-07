@@ -160,3 +160,74 @@ pakt elke item en de functie controleert elke item
 
 .replace
 best te gebruiken met forEach zodat je elke in item loopt en zonodig vervangt
+
+## Studieschuld opschonen
+
+**Wat heb ik gedaan?**
+
+Voor mijn data opschoning heb ik als eerst alle "Geen studieschuld" veranderd naar een 0.
+Daarna ben ik aan de slag gegaan met de data binnenin de string.
+
+De string heb ik daarna met een functie gesplit op "-" en de waardes in een array geplaatst. Hierdoor kan ik de gemiddelde uithalen.
+
+```javascript
+
+let studieSchuldLijst = ` datadatadata `.split('\n')
+
+function changeStringToNumber(array) {
+    // voor elk item een loop 
+    array.forEach((item, count) => { 
+        // zoekt naar de gegeven string en vervangt het met 0
+        array[count] = item.replace('Geen studieschuld', 0) 
+    })
+    // geef de array terug
+    return array 
+}
+// console log de functie met de array
+console.log(changeStringToNumber(studieSchuldLijst))
+
+
+console.log(main(studieSchuldLijst))
+
+
+// next function
+// what do i want the function to do?
+// + pak de waardes voor en na de "-"
+// + voeg de eerste en de tweede getal bij elkaar op en pak het gemiddelde
+
+function main(data) {
+
+//if contains streepje
+    return data.map((element) => {
+        // console.log(element)
+        if (element.includes('-')) {
+            element = splitString(element).toString()
+            console.log(element)
+            
+            return element
+            
+        }
+        return element
+    })
+}
+
+ //then split string into two strings and put in array
+function splitString(data) {
+    let splittedData = data.split('-')
+    console.log(splittedData)
+    return averageSum(splittedData[0], splittedData[1])
+}
+
+//convert strings to numbers
+//sum both values in array
+//divide by 2
+// return average
+
+function averageSum(a, b) {
+    // stackoverflow average 
+    return (a*1 + b*1) /2
+}
+
+console.log(main(studieSchuldLijst))
+
+```
