@@ -12,3 +12,15 @@ Ik heb voor het opschonen van de data FreeCodeCamp erbij gehaald en heb de volge
 ## .slice
 
 > The next method we will cover is slice(). slice(), rather than modifying an array, copies, or extracts, a given number of elements to a new array, leaving the array it is called upon untouched. slice() takes only 2 parameters — the first is the index at which to begin extraction, and the second is the index at which to stop extraction (extraction will occur up to, but not including the element at this index). Consider this:
+
+
+## Code snippets
+
+.map 
+Loop door het hele array en maakt direct een nieuwe array aan
+
+.forEach
+pakt elke item en de functie controleert elke item stuurt het niet door naar de array
+
+.replace
+best te gebruiken met forEach zodat je elke in item loopt en zonodig vervangt
