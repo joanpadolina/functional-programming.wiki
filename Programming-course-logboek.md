@@ -84,3 +84,8 @@ Nu leek het toch handig om een onderwerp te kiezen waar ik het zelfde Sunburst s
 Robert:
 
 [Robert Codepen](https://codepen.io/robertspier/pen/oNNqVNX?editors=0002)
+
+## Dag 4 | Donderdag
+Een functionele dag waarbij ik de hele dag stukje code heb geleerd via Free Code Camp. Hierbij ging het voornamelijk om de array manipulatie. Daarnaast ben ik aan de slag gegaan met het opschonen van data.
+Wat ik vandaag anders heb gedaan is een stappenplan opzetten. Ik vind het moeilijk om een functie te maken en heb hier vaak hulp nodig om de stappen voor mij uit te zetten. Als ik er niet uitkom probeer ik goed de documentatie te lezen en het help mij al een stuk verder. Waar ik nogsteeds vast loop is de functie uitschrijven en ik vergeet het ook aan te roepen. Voortaan ga ik hier opletten en ben al trots op mezelf en dat stukje code dat ik geschreven heb. Bekijk mijn [wiki voor data opschonen](https://github.com/joanpadolina/functional-programming/wiki/Functional-Programming).
+
