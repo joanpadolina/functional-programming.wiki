@@ -62,7 +62,7 @@ console.log(uppercaseArray);
 // alles wordt door elkaar gehaald met reverse en join
 function reverseArrayValues(array){
     return array.map((el) => {
-        return el.split("").reverse().join(""); // een manier om het leesbaarder te maken.
+        return el.split("").reverse().join(""); // dit is "chainen" van functies in javascript. Lees makkelijk in een zin. Het split op elk karakter en doet alles achterstevoren met reverse en daarna voegt join alles bij elkaar weer op.
     })
 }
 
