@@ -12,4 +12,5 @@
 
 ## Logboek
 
-1. [Week 1](https://github.com/joanpadolina/functional-programming/wiki/Programming-course-logboek)
+1. [Week 1](https://github.com/joanpadolina/functional-programming/wiki/Programming-course-logboek)1
+1. [ToDoList na feedback](https://github.com/joanpadolina/functional-programming/wiki/toDo-List)
