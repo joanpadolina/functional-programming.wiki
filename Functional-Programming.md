@@ -147,3 +147,9 @@ function averageSum(a, b) {
 console.log(main(studieSchuldLijst))
 
 ```
+
+## Reflectie
+
+Functional Programming wordt je gedwongen om totaal anders te denken dan hoe javascript oorspronkelijk de regels leest. Omdat ik altijd dacht dat je alle regels onder elkaar plaats (op de manier hoe het wordt gelezen) kan je dus functies roepen in een functie die later wordt gegeven. Het is nog steeds regel voor regel maar dat gaat op een gegeven moment zo snel achter elkaar dat je gauw de weg kwijt raakt in je code. Logica en met een gezond verstand functie schrijven is een Pre. Ik heb best veel blokkade als het gaat om functies schrijven. Wat ik nodig heb is een stappenplan per functie en wat nu nog nodig is, is dat iemand mij een naar weg stuurt die ik moet lopen. Dan krijg ik ook meer het gevoel van rust en helderheid. Het gaat niet vlot, ik heb me eraan toe gegeven dat ik meer tijd en hulp nodig ga hebben voor de komende tijd. Maar met de functie schrijven en dit aanroepen in een functie is wellicht heet meest voorkomende iets wat je gaat leren en vooral doen in dit vak. 
+
+Door het feit dat ik kleine stukjes functie, met eigenlijk 1 doel, heb geschreven en niet één grote maakt het meer soort van overzichtelijk maar tegelijkertijd is het wel veel code in één keer. Ik moet er maar aan wennen dat dit bestaat en voor mezelf een cheatsheet ergens vandaan halen om de verwarring te voorkomen tussen zelf geschreven functie en al bestaande functies. Goed begin van een cheatsheet zou deze [link](https://blog.templatetoaster.com/javascript-cheat-sheet/) zijn van template toaster. Eindelijk neem ik de tijd om daadwerkelijk een cheatsheet te vinden.
