@@ -9,7 +9,7 @@
 1. [SparQL](https://github.com/joanpadolina/functional-programming/wiki/SparQl)
 
 ## D3.js
-
+1. [D3 Introductie](https://github.com/joanpadolina/functional-programming/wiki/D3-introductie)
 ## Logboek
 
 1. [Week 1](https://github.com/joanpadolina/functional-programming/wiki/Programming-course-logboek)
