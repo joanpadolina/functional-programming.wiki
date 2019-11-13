@@ -47,6 +47,6 @@ Dit is een tweede versie van de data maar hier pak ik alle categorie van de coll
 
 ![radial2types](https://github.com/joanpadolina/functional-programming/blob/master/wiki%20assets/radialchart_2types.png)
 
-> De categorie collectie van het tropen museum. Niet echt leesbaar maar wel om te laten zien.
+> De categorie collectie van het tropen museum. Niet echt leesbaar maar wel goed om te laten zien.
 
 ![radial_1type](https://github.com/joanpadolina/functional-programming/blob/master/wiki%20assets/radialchrt-first.png)
