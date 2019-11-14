@@ -10,7 +10,7 @@
 
 ## D3.js
 1. [D3 Introductie](https://github.com/joanpadolina/functional-programming/wiki/D3-introductie)
-1. [D3 Bob de bouwer](https://github.com/joanpadolina/functional-programming/wiki/D3-Let's-build-something)
+1. [D3 Bob de bouwer](https://github.com/joanpadolina/functional-programming/wiki/D3-Bob-de-Bouwer)
 ## Logboek
 
 1. [Week 1](https://github.com/joanpadolina/functional-programming/wiki/Programming-course-logboek)
