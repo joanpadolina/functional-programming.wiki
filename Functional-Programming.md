@@ -149,6 +149,9 @@ console.log(main(studieSchuldLijst))
 
 ```
 
+## Wat heb ik met mijn lege waardes gedaan?
+Bij de studieschuld heb vond ik teksten zoals "geen studieschuld" en dit heb ik vervangen door een 0. Ik vond het zonde om dit te verwijderen aangezien ik dan minder data zou krijgen. Waardes met verschillende waardes heb daarna het gemiddelde ervan berekent waardoor dit meer pas bij de data.
+
 ## Reflectie
 
 Functional Programming wordt je gedwongen om totaal anders te denken dan hoe javascript oorspronkelijk de regels leest. Omdat ik altijd dacht dat je alle regels onder elkaar plaats (op de manier hoe het wordt gelezen) kan je dus functies roepen in een functie die later wordt gegeven. Het is nog steeds regel voor regel maar dat gaat op een gegeven moment zo snel achter elkaar dat je gauw de weg kwijt raakt in je code. Logica en met een gezond verstand functie schrijven is een Pre. Ik heb best veel blokkade als het gaat om functies schrijven. Wat ik nodig heb is een stappenplan per functie en wat nu nog nodig is, is dat iemand mij een naar weg stuurt die ik moet lopen. Dan krijg ik ook meer het gevoel van rust en helderheid. Het gaat niet vlot, ik heb me eraan toe gegeven dat ik meer tijd en hulp nodig ga hebben voor de komende tijd. Maar met de functie schrijven en dit aanroepen in een functie is wellicht heet meest voorkomende iets wat je gaat leren en vooral doen in dit vak. 
