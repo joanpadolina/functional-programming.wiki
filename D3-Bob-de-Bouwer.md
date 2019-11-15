@@ -1,4 +1,4 @@
-`Credits to [Mike Bostock](https://gist.github.com/mbostock/6fead6d1378d6df5ae77bb6a719afcb2)`
+Credits to [Mike Bostock](https://gist.github.com/mbostock/6fead6d1378d6df5ae77bb6a719afcb2 )
 
 # Introductie
 
