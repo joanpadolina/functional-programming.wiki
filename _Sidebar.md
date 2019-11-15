@@ -7,6 +7,7 @@
 1. [Functional Programming](https://github.com/joanpadolina/functional-programming/wiki/Functional-Programming)
 1. [Free Code Camp](https://github.com/joanpadolina/functional-programming/wiki/Free-Code-Camp)
 1. [SparQL](https://github.com/joanpadolina/functional-programming/wiki/SparQl)
+1. [Reduce mijn Data](https://github.com/joanpadolina/functional-programming/wiki/Reduce()-mijn-data)
 
 ## D3.js
 1. [D3 Introductie](https://github.com/joanpadolina/functional-programming/wiki/D3-introductie)
