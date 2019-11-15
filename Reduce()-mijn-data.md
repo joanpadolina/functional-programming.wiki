@@ -10,6 +10,9 @@ Waar ik tegen aanliep was de specifieke choCount te krijgen van de json maar ik 
  let results = json.results.bindings // dit is hoe ik in de juiste resultaat terecht kom
 ```
 
+Hier onder kan zien hoe de resultaten zijn gelogged als ik geen results.binding heb maar alleen results. Wat ik uiteindelijk nodig heb ik de waarde in de choCount ( die ik nu ook open heb staan).
+![result](https://github.com/joanpadolina/functional-programming/blob/master/wiki%20assets/results.png)
+
 Ik ben daarna door deze results gaan mappen om de juiste (choCount) te verkrijgen in mijn console.log
 
 ```js
@@ -18,6 +21,8 @@ choCountItems = results.map(item => {
         return item.choCount.value * 1
     })
 ```
+![choCount](https://github.com/joanpadolina/functional-programming/blob/master/wiki%20assets/choCount.png)
+
 Wat ik hier doe is een functie maken waardoor ik de `item` terug geeft met de waardes die er aangekoppeld is. dit vermenigvuldig is door 1 om 1 getal terug te krijgen. Als ik dit weg zou laten zouden alle waardes achterelkaar worden geplakt wat dus niet de bedoeling is. Dit is een tip ik mee gekregen heb van Wiebe Kremer. Dit heb ik allemaal in een variabel choCountItems gestopt zodat ik dit later kan aanroep met de juiste functie
 
 En wat krijg ik terug van de console?
@@ -34,3 +39,9 @@ En wat krijg ik terug van de console?
 // Hiermee print ik alle data uit die ik heb gekregen uit de query
     console.log('Alle data vind je hier',results)
 ```
+
+En tadaaa!
+De aantal beeldmaterialen in Afrika. Precies wat ik nodig had. Dit werkt dan als ik telkens de termmaster van het continent verander.
+
+![print](https://github.com/joanpadolina/functional-programming/blob/master/wiki%20assets/print%20totaal.png)
+
