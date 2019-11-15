@@ -50,3 +50,10 @@ Dit is een tweede versie van de data maar hier pak ik alle categorie van de coll
 > De categorie collectie van het tropen museum. Niet echt leesbaar maar wel goed om te laten zien.
 
 ![radial_1type](https://github.com/joanpadolina/functional-programming/blob/master/wiki%20assets/radialchrt-first.png)
+
+## Wat heb ik zelf gedaan uit de voorbeeld van Mike Bostock
+
+Om het mijn eigen data in de visualisatie te krijgen heb ik alleen data.csv veranderd naar mijn data om in ieder geval te tonen hoe het eruit ziet. Verder heb ik bijna alles gehouden van wat er al staat in de d3-scale-radial.js en de d3_index.js van Mike. Dit heb ik zo gedaan omdat het voor mij te snel en ingewikkeld werd als ik nog achter liep met de kennis van javascript.
+
+Kort maar eerlijk.
+
