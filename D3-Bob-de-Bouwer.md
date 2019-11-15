@@ -1,3 +1,5 @@
+`Credits to [Mike Bostock](https://gist.github.com/mbostock/6fead6d1378d6df5ae77bb6a719afcb2)`
+
 # Introductie
 
 Na het lezen van de wiki van D3 begon ik mij iets comfortable te voelen in de werking ervan. Maar dit betekent niet dat ik het helemaal begrijp. Om een begin te maken heb ik een voorbeeld opgezocht die past bij mijn concept. Daarna ben ik dit verder gaan uitwerken zodat ik mijn eigen data kan toe voegen.
