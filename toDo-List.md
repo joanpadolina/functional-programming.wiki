@@ -8,3 +8,16 @@
 - [ ] 
 - [ ] 
 - [ ] 
+
+
+Feedback 15 november
+
+Visualiseren nog niet af
+
+Simpele chart pakken zoals een pi-chart of een bar chart
+
+Begrip hebben in D3
+
+Transformeren van data 
+
+Aanvulling herkansing geef aan wat precies van jouw is
