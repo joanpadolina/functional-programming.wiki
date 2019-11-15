@@ -18,6 +18,10 @@ Wat er vooral mis aan deze dag is zelf code typen. Dit vind ik toch een lang pro
 
 # Donderdag
 
-Feedback concept presentatie
+Feedback concept presentatie. Over het algemeen was mijn concept goed. Ik was helaas niet duidelijk met het introduceren ervan. Maar dit komt ook omdat ik als eerste was en nog niet helemaal begreep hoe het structuur in elkaar zat. Het werd ook niet gedaan op mijn laptop dus dat was even puzzelen. 
+
+Wat ik vandaag gedaan heb ik veel puzzelen in de code. Begrip hebben en wat ik bereikt heb afgelopen periode. 
 
 # Vrijdag
+
+Feedback day
